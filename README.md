@@ -16,4 +16,4 @@ Java Developer
 # 📫 Connect with me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/wiktoria-peretiatkowicz
-- 📧 Email: wiktoria.peretiatkowicz.contact@gmail.com
+- 📧 Email: me@wkktoria.dev
